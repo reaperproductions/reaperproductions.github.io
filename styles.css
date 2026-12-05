@@ -83,8 +83,8 @@ header.nav {
 /* hero */
 .hero { text-align: center; padding: 48px 20px 40px; }
 .hero .logo {
-  max-width: 520px;
-  width: 90%;
+  max-width: 900px;
+  width: 96%;
   height: auto;
   mix-blend-mode: screen;
   filter: drop-shadow(0 0 24px rgba(178, 24, 28, 0.45));
