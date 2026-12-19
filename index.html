@@ -9,6 +9,46 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=4">
+<style>
+  .hub-item {
+    display: flex;
+    gap: 16px;
+    align-items: baseline;
+    padding: 14px 4px;
+    border-bottom: 1px solid var(--line);
+  }
+  .hub-item:last-child { border-bottom: 0; }
+  .hub-name { flex: 1; }
+  .hub-name b { color: #fff; }
+  .hub-name .note { color: var(--muted); font-size: 14px; display: block; margin-top: 2px; }
+  .hub-price { color: var(--red-bright); font-weight: bold; white-space: nowrap; }
+  .hub-buy { white-space: nowrap; }
+  .hub-section { margin-bottom: 40px; }
+  .hub-section h3 {
+    font-family: "Creepster", cursive;
+    font-size: 30px;
+    letter-spacing: 2px;
+    color: #fff;
+    margin: 0 0 6px;
+  }
+  .hub-section .hub-total { color: var(--red-bright); font-weight: bold; letter-spacing: 1px; }
+  .hub-local { color: var(--muted); font-style: italic; }
+  .hub-item.bought { opacity: 0.45; }
+  .hub-item.bought .hub-buy { display: none; }
+  .bought-tag {
+    display: inline-block;
+    background: #2a2a2a;
+    color: var(--red-bright);
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 13px 26px;
+    border-radius: 6px;
+    border: 1px solid var(--red-bright);
+    text-transform: uppercase;
+    font-size: 15px;
+    white-space: nowrap;
+  }
+</style>
 </head>
 <body>
 
@@ -20,7 +60,7 @@
       <a href="#films">Films</a>
       <a href="#night-shift">Night Shift</a>
       <a href="#crowdfunding">Crowdfunding</a>
-      <a href="gifthub.html">Buy a product</a>
+      <a href="#buy-a-product">Buy a product</a>
       <a href="#delirium">Delirium</a>
       <a href="casting.html">Casting Call</a>
       <a href="merch.html">Merch Shop</a>
@@ -94,7 +134,7 @@
     <p>
       <a class="btn" href="#crowdfunding">Help Fund the Film</a>
       &nbsp;
-      <a class="btn ghost" href="gifthub.html">Buy a Product</a>
+      <a class="btn ghost" href="#buy-a-product">Buy a Product</a>
     </p>
   </section>
 
@@ -111,8 +151,8 @@
       <h3>Night Shift</h3>
       <p><strong>70+ minute horror feature. Practical effects. Real scares.</strong></p>
       <p>Mara works the graveyard shift at the county morgue. One night, cold storage won't stay shut — and something in the dark is collecting the dead. Drawer 14 is the one that worries her most.</p>
-      <span class="stamp">100% goes to the film</span>
-      <p>Night Shift is crowdfunding now on GoFundMe — and 100% goes to the film: props, effects, food for the cast &amp; crew, and everything it takes to finish it.</p>
+      <span class="stamp">Every donation helps make the film</span>
+      <p>Night Shift is crowdfunding now on GoFundMe — every donation helps make the film: props, effects, food for the cast &amp; crew, and everything it takes to finish it.</p>
       <p>
         <a class="btn" href="https://www.gofundme.com/f/help-make-night-shift-happen" target="_blank" rel="noopener">Donate on GoFundMe</a>
         &nbsp;
@@ -121,6 +161,376 @@
       <p><strong>Live auditions — Friday, January 8, 2027, 2–5pm at Lake Theatre, 117 E. Dwight Ave, Oscoda, MI.</strong> No experience required. Under 18 must bring a parent/guardian. All casting &amp; acting positions are volunteer (unpaid).</p>
     </div>
   </section>
+
+  <section id="buy-a-product">
+    <h2 class="red">Buy a Product</h2>
+    <p class="sub">Don't want to donate cash? Buy a supply for the film instead. Pick an item, buy it at the link, and it goes straight into the movie.</p>
+
+    <div class="casefile">
+      <p class="file-no">HOW IT WORKS</p>
+      <h3>Message Noah first. Then buy it. It goes in the film.</h3>
+      <p>Pick any item below, then <strong>message Noah first</strong> — <a href="mailto:reaperproductions737@gmail.com">reaperproductions737@gmail.com</a> or <a href="https://www.facebook.com/share/19RkB7pCwU/" target="_blank" rel="noopener">Reaper Productions on Facebook</a> — to check it's still needed. He'll confirm and send you the shipping address, then you buy it through the link and ship it to him (or arrange drop-off). Don't buy or ship anything without checking with him first.</p>
+      <p>Every item on this list is something the film actually needs. Items marked <strong>BOUGHT</strong> are already covered — please pick something else. If you'd rather give cash, the GoFundMe takes that too — every donation helps make the film.</p>
+      <p>
+        <a class="btn" href="https://www.gofundme.com/f/help-make-night-shift-happen" target="_blank" rel="noopener">Donate on GoFundMe</a>
+      </p>
+    </div>
+
+    <hr class="rule" style="margin: 36px 0;">
+
+    <!-- TO MARK AN ITEM BOUGHT: add class "bought" to its hub-item div and replace its Buy link with <span class="bought-tag">BOUGHT</span> -->
+    <!-- LIST 1: PROPS, RIGS, LIGHTING, CONSUMABLES -->
+    <div class="hub-section">
+      <h3>Film Supplies</h3>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Working lantern</b></div>
+        <a class="btn hub-buy" href="https://www.calranch.com/products/home-gift/indoor-home-decor/indoor-lighting/gerson-11-in-fireglow-hurricane-lantern--rustic-brown-0091344140" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Blackout curtains, 2 panels</b></div>
+        <a class="btn hub-buy" href="https://www.walmart.com/ip/942642944" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Plastic skeleton, ~4 in</b></div>
+        <a class="btn hub-buy" href="https://www.etsy.com/listing/4515429008/glowing-eyes-skeleton-rearview-mirror" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Yellow flowers with vase</b></div>
+        <a class="btn hub-buy" href="https://www.walmart.com/ip/10222469509" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Forceps, 12 total</b></div>
+        <a class="btn hub-buy" href="https://www.kingpintattoosupply.com/products/hemostat-forceps?variant=45852155543834" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Body bag</b></div>
+        <a class="btn hub-buy" href="https://www.kempusa.com/kemp-usa-heavy-duty-post-mortem-bags.html" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Gold wedding band</b></div>
+        <a class="btn hub-buy" href="https://www.etsy.com/listing/1352155280/gold-wedding-band-for-men-minimalist" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Leather wrist &amp; ankle restraints</b></div>
+        <a class="btn hub-buy" href="https://shop.com/products/7246224818345" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Red lighting gel sheet</b></div>
+        <a class="btn hub-buy" href="https://www.glazerscamera.com/products/medium-red-21-x24?variant=35176090107949" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Daylight bulbs, 4-pack</b></div>
+        <a class="btn hub-buy" href="https://www.target.com/p/ge-household-lighting-4pk-60w-led-a19-daylight/-/A-94350968" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>LED shop light, 4 ft</b></div>
+        <a class="btn hub-buy" href="https://sunco.com/products/white-led-shop-light-utility-frosted-4500-lumens?variant=40338220089411" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Soft video light with softbox</b></div>
+        <a class="btn hub-buy" href="https://www.walmart.com/ip/20504454387" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Fog fluid, 1 gallon</b></div>
+        <a class="btn hub-buy" href="https://www.walmart.com/ip/724391821" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Fake blood, 13.5 oz bottle</b></div>
+        <a class="btn hub-buy" href="https://www.fun.com/pint-of-blood-halloween-decoration.html?mpid=68089" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Vegetable glycerin, 16 oz</b></div>
+        <a class="btn hub-buy" href="https://www.walmart.com/ip/115528309" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <p class="hub-local">Buy fresh locally on shoot day (no link — grab them yourself and bring them over): paper bag + maple bar donut, gas-station sandwich, dry ice.</p>
+    </div>
+
+    <hr class="rule" style="margin: 36px 0;">
+
+    <!-- LIST 2: BUILD SUPPLIES -->
+    <div class="hub-section">
+      <h3>Build Supplies</h3>
+      
+
+      <h3 style="font-size: 24px; margin-top: 28px;">Supplies</h3>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Plywood 3/4", 4x8 — 3 sheets</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/ARAUCO-AC-Sanded-Pine-Plywood-Panel-Common-23-32-in-x-4-ft-x-8-ft-Actual-0-688-in-x-48-in-x-96-in-917766/308602362" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Plywood 1/2", 4x8 — 6 sheets</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/ARAUCO-Cabinet-Grade-Plywood-Panel-Common-15-32-in-x-4-ft-x-8-ft-Actual-0-468-in-x-48-in-x-96-in-1616620/308681196" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>2x4 x 8 ft studs — 20</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/2-in-x-4-in-x-96-in-Prime-Kiln-Dried-Whitewood-Stud-161640/305472530" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Full-extension drawer slides 22", 100 lb — 2 x 10-pair packs</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B07FM5214C" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Steel bar drawer pulls ~5–6" — 30-pack</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B08BL93QMX" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Wood screws #8 x 2-1/2" — 1 lb box</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Grip-Rite-8-x-2-1-2-in-2-Phillips-Bugle-Head-Coarse-Thread-Wood-Screws-1-lb-Box-212GS1/100128995" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Wood screws #8 x 1-1/4" — 1 lb box</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Grip-Rite-8-x-1-1-4-in-Star-Drive-Dual-Flat-Head-Coarse-Thread-Construction-Screws-1-lb-Box-114GCS1/204982239" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Heavy-duty swivel casters 3" — set of 8</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B0CR96K4G9" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Brass number plates 1–20 — 20-pack</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B0F4KNYZB1" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Grey latex paint, 1 gal</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/BEHR-ULTRA-1-gal-Home-Decorators-Collection-HDC-NT-20-Cotton-Grey-Extra-Durable-Eggshell-Enamel-Interior-Paint-Primer-275001/203557804" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Metallic silver spray paint — 2 cans</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Rust-Oleum-Specialty-11-oz-Silver-Metallic-Spray-Paint-340648/307244858" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <h3 style="font-size: 24px; margin-top: 28px;">Supplies</h3>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Braided fishing line 100 lb, 150 yd spool</b></div>
+        <a class="btn hub-buy" href="https://www.shopabunda.com/products/reaction-tackle-braided-fishing-line-pro-grade-power-performance-for-saltwater-or-freshwater-fish-colored-fishing-line-braid-for-extra-visibility-f9be2146-734e-4a00-b293-0982661abc8b" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Screw-eye hooks 1/4" — 2 x 10-pack</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Prime-Line-1-4-in-x-4-1-8-in-Zinc-Plated-Steel-Round-Bend-Screw-Hooks-10-Pack-9068359/311949893" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Small single pulleys ~1-1/2" — 4</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Everbilt-1-1-2-in-Zinc-Plated-Rigid-Single-Pulley-44144/205887587" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Clear vinyl tubing 1/2" ID x 10 ft</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Clear-Vinyl-Tubing-1-2-in-ID-x-5-8-in-OD-10-FT-Plastic-PVC-Tubing-Flexible-Clear-Hose-1-16-in-Wall-Thickness-TMYXG12INCH1S2D88V0-250408/335729016" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Submersible fountain pump ~80 GPH</b></div>
+        <a class="btn hub-buy" href="https://www.shopabunda.com/products/aquaneat-small-fountain-pump-80-gph-mini-submersible-water-pump-with-3-3-ft-tubing-for-aquarium-fish-tank-pet-water-fountain-water-table-waterfall" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>5-gal bucket + lid</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/sets/The-Home-Depot-5-gal-Orange-Paint-Bucket-Lid-and-5-Gallon-Orange-Homer-Bucket-Combo/337487280" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Aquarium air pump + airline tubing</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B073DWVX5P" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Twin inflatable air mattress</b></div>
+        <a class="btn hub-buy" href="https://www.walmart.com/ip/Ozark-Trail-Twin-Air-Mattress-10-inch-Air-Bed-Inflatable-Air-Mattress-Blow-Up-Mattress-without-Pump/562661570" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <h3 style="font-size: 24px; margin-top: 28px;">Supplies</h3>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Nylon rope 1/2" x 25 ft</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Everbilt-1-2-in-x-25-ft-Double-Braided-Nylon-Dock-Line-Rope-70712/205804710" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Climbing harness, adult</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B06W51R65X" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Locking carabiners 25 kN — 2-pack</b></div>
+        <a class="btn hub-buy" href="https://www.business.walmart.com/ip/25KN-Locking-Climbing-Carabiner-Clip-UIAA-Certified-Heavy-Duty-Carabiner-for-Rock-Climbing-Rappelling-Hunting-and-Rescue-2-Pack/18075969345" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Forged eye bolt 1/2" x 6"</b></div>
+        <a class="btn hub-buy" href="https://www.tractorsupply.com/tsc/product/national-hardware-n245-167-3260-eye-bolt-galvanized-3542263" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Hollow-core door slab 36x80, primed</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Gela-36x80-in-1-Panel-White-Primed-Hollow-Core-Interior-Molded-Door-Slab-HDC106-MY1P-36x80IN/340730062" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Door hinges 3-1/2" — 3-pack</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Everbilt-3-Pack-3-1-2-in-x-5-8-in-Radius-Satin-Nickel-Butt-Door-Hinge-99371/335110374" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Spring hinges 3-1/2" — 2</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Everbilt-3-1-2-in-x-5-8-in-Radius-Matte-Black-Adjustable-Spring-Hinge-28856/314150766" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Passage knob / latch set</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Defiant-Defiant-Simple-Series-Round-Satin-Nickel-Hall-Closet-Door-Knob-TFX230B/334470959" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <h3 style="font-size: 24px; margin-top: 28px;">Supplies</h3>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Adjustable drywall stilts — 1 pair</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B0BX8CBBLW" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Black robe fabric — 5 yd</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/Natural-Embroidery-Quilting-Material-Apparel/dp/B09PH9HBM6" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Wooden dowel rods 1/2" x 36" — 6</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Waddell-Oak-Round-Dowel-36-in-x-0-5-in-Sanded-and-Ready-for-Finishing-Versatile-Wooden-Rod-for-DIY-Home-Projects-6508U/100553968" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>PVC pipe 1" x 10 ft — 2</b></div>
+        <a class="btn hub-buy" href="https://www.homedepot.com/p/Charlotte-Pipe-1-in-x-10-ft-PVC-Schedule-40-Tubing-DWV-Pipe-PVC040100600RS/100348473" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Liquid latex 32 oz</b></div>
+        <a class="btn hub-buy" href="https://camerareadycosmetics.com/collections/sfx-makeup/products/ben-nye-liquid-latex" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Spirit gum adhesive, 1 oz</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B00UXURP9Q" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Scar / modeling wax ~1.5 oz</b></div>
+        <a class="btn hub-buy" href="https://camerareadycosmetics.com/collections/stage-makeup/products/mehron-synwax" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <h3 style="font-size: 24px; margin-top: 28px;">Supplies</h3>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Smooth-On Alja-Safe lifecasting alginate — 3 lb box</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B000KVSU60" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Plaster bandage rolls 4" x 15 ft — 10 pack</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B0DXK5D6D9" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Ultracal 30 gypsum cement — 10 lb</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B06XWR2QD8" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Smooth-On Dragon Skin 10 Medium silicone — trial size</b></div>
+        <a class="btn hub-buy" href="https://shop.smooth-on.com/dragon-skin-10-medium" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Mehron latex bald cap</b></div>
+        <a class="btn hub-buy" href="https://www.stageandscreenfx.com/collections/mehron/products/latex-bald-cap" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Vaseline petroleum jelly 13 oz — 3 pack</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B001ECQ4L2" target="_blank" rel="noopener">Buy</a>
+      </div>
+    </div>
+
+    <hr class="rule" style="margin: 36px 0;">
+
+    <!-- LIST 3: CAMERA & EQUIPMENT -->
+    <div class="hub-section">
+      <h3>Camera &amp; Equipment</h3>
+      
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Sony ZV-E10 Mirrorless Camera with 16-50mm Lens (Black)</b></div>
+        <a class="btn hub-buy" href="https://www.bestbuy.com/product/sony-zv-e10-mirrorless-camera-with-16-50mm-ii-lens-black-zve10kb/JXJ7868VXW/sku/12181670" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>RODE VideoMic GO II Shotgun Microphone</b></div>
+        <a class="btn hub-buy" href="https://www.precision-camera.com/rode-videomic-go-ii-ultracompact-analog-usb-camera-mount-shotgun-microphone/" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>SanDisk 128GB Extreme PRO SDXC Memory Card</b></div>
+        <a class="btn hub-buy" href="https://mpex.com/sandisk-128gb-extreme-pro-uhs-i-sdxc-memory-card.html" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>SmallRig NP-FW50 Rechargeable Battery (USB-C)</b></div>
+        <a class="btn hub-buy" href="https://www.smallrig.com/smallrig-NP-FW50-USB-C-Rechargeable-Camera-Battery-4330.html" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Seagate 2TB Portable External Hard Drive</b></div>
+        <a class="btn hub-buy" href="https://www.amazon.com/dp/B08ZJG6TVT" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>Neewer LL38 Video Tripod with Fluid Head</b></div>
+        <a class="btn hub-buy" href="https://neewer.com/products/neewer-ll38-79-camera-tripod-quick-release-with-fluid-head-66606643" target="_blank" rel="noopener">Buy</a>
+      </div>
+
+      <div class="hub-item">
+        <div class="hub-name"><b>HP 15.6&quot; Touchscreen Laptop — AMD Ryzen 7, 16GB RAM, 512GB SSD</b></div>
+        <a class="btn hub-buy" href="https://www.staples.com/hp-15-6-touchscreen-laptop-amd-ryzen-7-7730u-16gb-ram-512gb-ssd-windows-11-home-natural-silver-d96e6ua-aba/product_24789963" target="_blank" rel="noopener">Buy</a>
+      </div>
+    </div>
+
+    <hr class="rule" style="margin: 36px 0;">
+
+    <div class="contact-box">
+      <p><strong>Questions? Want to help another way?</strong></p>
+      <p>Message Noah — <a href="mailto:reaperproductions737@gmail.com">reaperproductions737@gmail.com</a> — or reach out on <a href="https://www.facebook.com/share/19RkB7pCwU/" target="_blank" rel="noopener">Facebook</a>. Cash donations go through the GoFundMe, and every donation helps make the film.</p>
+      <p><a class="btn" href="https://www.gofundme.com/f/help-make-night-shift-happen" target="_blank" rel="noopener">Donate on GoFundMe</a></p>
+    </div>
+
+    </section>
 
   <hr class="rule">
 
@@ -135,7 +545,7 @@
       <p><em>Don&rsquo;t lose your mind &mdash; as it may stay here forever.</em></p>
       <p>2204 Alger St, Mikado, MI</p>
       <p><a class="btn" href="https://gofund.me/66b022da7" target="_blank" rel="noopener">Donate to the Haunt</a></p>
-      <p style="color: var(--muted);">100% goes to the haunt and film experiences.</p>
+      <p style="color: var(--muted);">Every donation helps keep the haunt and film experiences going.</p>
     </div>
   </section>
 
